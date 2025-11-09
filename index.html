@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/style-2.css">
+    <link rel="stylesheet" href="./styles/style-3.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="nav-1">
+                <img src="./images/icon-menu.svg" class="hamburger" alt="">
+                <img src="./images/logo.svg" class="logo" alt="">
+                <ul>
+                    <img src="./images/icon-close.svg" class="close-icon" alt="">
+                    <li>Collections</li>
+                    <li>Men</li>
+                    <li>Women</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="cart-box">
+                <div>
+                    <img src="./images/icon-cart.svg" class="icon-cart" alt=""><sup></sup>
+                </div>
+                <img src="./images/image-avatar.png" class="avatar" alt="Avatar">
+            </div>
+            <div id="cart-items">
+                <p class="cart">Cart</p>
+                <hr>
+                <p class="empty">Your cart is empty</p>
+                <div id="products"></div>
+            </div>
+        </nav>
+        <div class="sec-1">
+            <div class="img-container">
+                <img src="./images/image-product-1.jpg" class="img" id="img-1" alt="">
+
+                <div class="arrow">
+                    <img src="./images/icon-previous.svg" class="arrows previous" alt="">
+                    <img src="./images/icon-next.svg" class="arrows next" alt="">
+                </div>
+
+                <div class="thumbnails">
+                    <img src="./images/image-product-1-thumbnail.jpg" class="thumb-img"
+                        data-img="/images/image-product-1.jpg" class="img" alt="">
+                    <img src="./images/image-product-2-thumbnail.jpg" class="thumb-img"
+                        data-img="/images/image-product-2.jpg" class="img1" alt="">
+                    <img src="./images/image-product-3-thumbnail.jpg" class="thumb-img"
+                        data-img="/images/image-product-3.jpg" class="img2" alt="">
+                    <img src="./images/image-product-4-thumbnail.jpg" class="thumb-img"
+                        data-img="/images/image-product-4.jpg" class="img3" alt="">
+                </div>
+            </div>
+
+
+
+            <div class="sec-2" data-id="0" data-name="Fall Limited Edition Sneakers" data-price="125.00">
+                <h5>Sneaker Company</h5>
+                <h1>Fall Limited Edition Sneakers</h1>
+                <p class="sec-2-p"> These low-profile sneakers are your perfect casual wear companion. Featuring a
+                    durable
+                    rubber outer sole, they’ll withstand everything the weather can offer.</p>
+                <div class="price-container">
+                    <div class="price">
+                        <h2>$125.00 </h2>
+                        <span>50%</span>
+                    </div>
+                    <p class="price-p">$250.00</p>
+                </div>
+                <div class="btn-container">
+                    <div class="btns">
+                         <i class="fa-solid fa-minus"></i>
+                        <h3 id="display">0</h3>
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <button>
+                        <img src="./images/cart-2.svg" class="btn-img" alt="">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div id="overlay"></div>
+    <div class="light-box">
+         <i class="fa-solid fa-close"></i>
+        <img src="./images/image-product-1.jpg" class="light-img" alt="">
+        <div class="prev"><i class="fa-solid fa-angle-left"></i></div>
+         <div class="right"><i class="fa-solid fa-angle-right"></i></div>
+        <div class="thum2-container">
+            <div class="img-con">
+                <img src="./images/image-product-1-thumbnail.jpg" class="thumb-img1" data-img="/images/image-product-1.jpg" alt="">
+            </div>
+            <div class="img-con">
+                <img src="./images/image-product-2-thumbnail.jpg" class="thumb-img1" data-img="/images/image-product-2.jpg" alt="">
+            </div>
+            <div class="img-con">
+                <img src="./images/image-product-3-thumbnail.jpg" class="thumb-img1" data-img="/images/image-product-3.jpg" alt="">
+            </div>
+            <div class="img-con">
+                <img src="./images/image-product-4-thumbnail.jpg" class="thumb-img1" data-img="/images/image-product-4.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <script src="./script/script.js"></script>
+</body>
+
+</html>
